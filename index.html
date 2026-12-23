@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jincastle Studio — 기술 제품 3D 영상 · 인터랙티브 웹 · 상담 챗봇</title>
+<meta name="description" content="부품 속 구조와 작동 원리를 3D 영상과 직접 돌려 보는 웹 페이지로 만들고, 회사 자료에서 답을 찾는 상담 챗봇을 붙입니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="alternate" hreflang="en" href="en/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jin-castle.github.io/studio/">
+<meta property="og:url" content="https://jin-castle.github.io/studio/">
+<meta property="og:image" content="https://jin-castle.github.io/studio/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="Jincastle Studio — 기술 제품 3D 영상 · 인터랙티브 웹 · 상담 챗봇">
+<meta property="og:description" content="부품 속 구조와 작동 원리를 3D 영상과 직접 돌려 보는 웹 페이지로 만들고, 회사 자료에서 답을 찾는 상담 챗봇을 붙입니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071d40'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23a9d8ff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23e4f4ff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#020813">
+<link rel="stylesheet" href="style.css?v=4">
+<script>document.documentElement.classList.add('js'); if (/[?&]still/.test(location.search)) document.documentElement.classList.add('still');</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+
+<div class="brand"><a href="#top">Jincastle Studio</a><a class="lang" href="en/" lang="en" hreflang="en">EN</a></div>
+
+<header class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline poster="assets/poster/hero.jpg" src="assets/video/hero.mp4"></video>
+  <div class="hero-shade"></div>
+  <div class="hero-copy">
+    <p class="kicker">3D 설명 영상 · 인터랙티브 웹 · 상담 챗봇</p>
+    <h1>어려운 기술 제품을<br>한눈에 보이게</h1>
+    <p class="lead">부품 속 구조와 작동 원리를 3D 영상과 직접 돌려 보는 웹 페이지로 만듭니다. 회사 자료에서 답을 찾아 주는 상담 챗봇도 함께 붙입니다.</p>
+    <div class="cta">
+      <a class="btn primary" href="#work">작업 보기</a>
+      <a class="btn" href="#contact">문의하기</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="sec" id="services">
+  <h2>하는 일</h2>
+  <div class="grid3">
+    <article class="card rv">
+      <h3>3D 제품 설명 영상</h3>
+      <p>분해도, 단면, 작동 순서를 한 편에 담습니다. 전시회 화면, 제품 상세 페이지, 영업 자료에 쓰입니다.</p>
+      <ul>
+        <li>길이 15~60초, 1080p MP4</li>
+        <li>한국어·영어 자막 화면</li>
+        <li>화면에 넣는 수치는 받은 자료와 출처가 있는 값만</li>
+      </ul>
+      <a class="more" href="#work">영상 보기</a>
+    </article>
+    <article class="card rv">
+      <h3>인터랙티브 3D 웹 페이지</h3>
+      <p>방문자가 제품을 직접 돌리고 분해해 봅니다. 설치 없이 브라우저에서 열리고 휴대폰에서도 동작합니다.</p>
+      <ul>
+        <li>회전, 분해, 부품별 설명</li>
+        <li>기존 홈페이지에 끼워 넣는 형태도 가능</li>
+        <li>느린 기기에서는 해상도를 자동으로 낮춤</li>
+      </ul>
+      <a class="more" href="#demo">직접 해 보기</a>
+    </article>
+    <article class="card rv">
+      <h3>자료 기반 상담 챗봇</h3>
+      <p>사양서, 설치 안내, 보증 규정 같은 회사 문서에서 답을 찾습니다. 답마다 근거 문서를 함께 보여 줍니다.</p>
+      <ul>
+        <li>자료에 없는 질문은 없다고 답하고 담당자에게 연결</li>
+        <li>문서를 바꾸면 답도 바뀜</li>
+        <li>홈페이지 한쪽에 붙는 창 형태</li>
+      </ul>
+      <a class="more" href="#chat">질문해 보기</a>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <p class="idx">작업</p>
+  <h2>영상</h2>
+  <p class="sub">그림을 누르면 재생됩니다. 모두 소리 없는 영상입니다.</p>
+  <div class="grid2">
+    <figure class="work rv" data-video="camera">
+      <button class="play" aria-label="폴디드 줌 카메라 모듈 영상 재생"><img src="assets/poster/camera.jpg" alt="카메라 모듈 분해도" loading="lazy"><span class="tri"></span></button>
+      <figcaption><strong>폴디드 줌 카메라 모듈</strong><span class="len">45초</span>
+        <p>얇은 폰에 긴 망원 렌즈가 들어가는 원리를 분해도와 단면으로 설명합니다.</p></figcaption>
+    </figure>
+    <figure class="work rv" data-video="glass">
+      <button class="play" aria-label="반도체 유리기판 영상 재생"><img src="assets/poster/glass.jpg" alt="반도체 기판 층 구조" loading="lazy"><span class="tri"></span></button>
+      <figcaption><strong>반도체 유리기판</strong><span class="len">42초</span>
+        <p>칩을 받치는 기판의 가운데 층을 유리로 바꾸면 무엇이 달라지는지 층 구조로 보여 줍니다.</p></figcaption>
+    </figure>
+    <figure class="work rv" data-video="mrmuf">
+      <button class="play" aria-label="HBM 적층 공정 MR-MUF 영상 재생"><img src="assets/poster/mrmuf.jpg" alt="HBM 적층 분해도" loading="lazy"><span class="tri"></span></button>
+      <figcaption><strong>HBM 적층 공정 MR-MUF</strong><span class="len">45초</span>
+        <p>D램을 쌓아 만드는 AI 메모리에서 칩을 한 번에 잇고 틈을 채우는 공정을, 기존 필름 방식과 나란히 단면으로 보여 줍니다.</p></figcaption>
+    </figure>
+    <figure class="work rv" data-video="cas500">
+      <button class="play" aria-label="차세대중형위성 표준 플랫폼 영상 재생"><img src="assets/poster/cas500.jpg" alt="위성 본체와 탑재체 분해도" loading="lazy"><span class="tri"></span></button>
+      <figcaption><strong>차세대중형위성 표준 플랫폼</strong><span class="len">42초</span>
+        <p>500 kg급 위성 본체를 공통으로 두고 탑재체만 바꿔 여러 임무를 맡기는 방식을, 차세대중형위성 1~5호를 예로 보여 줍니다.</p></figcaption>
+    </figure>
+    <figure class="work rv" data-video="robot">
+      <button class="play" aria-label="휴머노이드 센싱 모듈 영상 재생"><img src="assets/poster/robot.jpg" alt="휴머노이드 로봇과 센서" loading="lazy"><span class="tri"></span></button>
+      <figcaption><strong>휴머노이드 센싱 모듈</strong><span class="len">44초</span>
+        <p>로봇이 물체를 보고, 거리를 재고, 잡기까지의 과정을 센서 단위로 따라갑니다.</p></figcaption>
+    </figure>
+    <figure class="work rv" data-video="stealth">
+      <button class="play" aria-label="스텔스 메타표면 흡수체 영상 재생"><img src="assets/poster/stealth.jpg" alt="메타표면 흡수체 구조" loading="lazy"><span class="tri"></span></button>
+      <figcaption><strong>스텔스 메타표면 흡수체</strong><span class="len">45초</span>
+        <p>표면에 새긴 작은 구조가 레이더 전파를 흡수하는 원리를 기체에서 구조 하나까지 확대하며 설명합니다.</p></figcaption>
+    </figure>
+    <figure class="work rv" data-video="dcut">
+      <button class="play" aria-label="D컷 렌즈 영상 재생"><img src="assets/poster/dcut.jpg" alt="D컷 렌즈" loading="lazy"><span class="tri"></span></button>
+      <figcaption><strong>D컷 렌즈</strong><span class="len">18초</span>
+        <p>둥근 렌즈의 위아래를 잘라 모듈 높이를 줄이는 방법을 짧게 보여 줍니다.</p></figcaption>
+    </figure>
+    <figure class="work rv" data-video="metalens">
+      <button class="play" aria-label="메타렌즈 도입 영상 재생"><img src="assets/poster/metalens.jpg" alt="메타렌즈" loading="lazy"><span class="tri"></span></button>
+      <figcaption><strong>메타렌즈 도입 영상</strong><span class="len">20초 반복</span>
+        <p>나노 기둥 하나에서 렌즈 전체까지 끊김 없는 카메라 이동 한 번으로 보여 주는 홈페이지 첫 화면용 영상입니다.</p></figcaption>
+    </figure>
+  </div>
+  <p class="fine">카메라 모듈, 유리기판, 센싱 모듈, D컷 렌즈 영상은 LG이노텍이, MR-MUF 영상은 SK하이닉스가 공개한 자료를, 차세대중형위성 영상은 KAI가 개발에 참여한 위성에 관해 공개된 자료(eoPortal, 발사 보도)를 읽고 직접 기획·제작한 개인 작업입니다. 해당 기업의 의뢰를 받았거나 기업이 만든 영상이 아닙니다. 형상과 치수는 설명을 위해 단순화했습니다.</p>
+
+  <h2 class="gap">웹</h2>
+  <a class="work wide rv" href="https://jin-castle.github.io/" target="_blank" rel="noopener">
+    <img src="assets/poster/research-site.jpg" alt="빛의 길을 따라 내려가는 연구 소개 사이트 첫 화면" loading="lazy">
+    <div>
+      <strong>빛의 길을 따라 내려가는 연구 소개 사이트</strong>
+      <p>스크롤을 내리면 빛 한 줄기가 메타표면, 역설계, 실리콘 포토닉스, AR 도파관을 차례로 지나갑니다. 3D 장면 하나가 페이지 전체에 고정돼 있고, 구간마다 부품이 분해되며 설명이 붙습니다.</p>
+      <p class="tools">Three.js · 한국어/영어 · 휴대폰 대응 · 느린 기기용 자동 해상도 조절</p>
+      <span class="more">jin-castle.github.io 열기</span>
+    </div>
+  </a>
+</section>
+
+<section class="sec" id="demo">
+  <p class="idx">직접 해 보기 1</p>
+  <h2>돌리고, 분해해 보는 제품 페이지</h2>
+  <p class="sub">끌어서 돌리고, 부품을 누르면 설명이 나옵니다. 아래 막대로 분해하고, '단면'을 켜면 조립된 상태에서 속이 보입니다.</p>
+  <div class="demo rv">
+    <div class="demo-stage" id="demo3d">
+      <canvas aria-label="카메라 모듈 3D 분해도"></canvas>
+      <svg class="leaders" aria-hidden="true"></svg>
+      <div class="labels" aria-hidden="true"></div>
+      <div class="tools3d">
+        <button type="button" id="btn-cut" aria-pressed="false">단면</button>
+        <button type="button" id="btn-ray" aria-pressed="true">빛 경로</button>
+        <button type="button" id="btn-reset">처음으로</button>
+      </div>
+      <div class="partcard" id="partcard" hidden><strong></strong><p></p></div>
+      <label class="slider">조립<input id="explode" type="range" min="0" max="1" step="0.01" value="0" aria-label="분해 정도">분해</label>
+    </div>
+    <ol class="partlist" id="partlist"></ol>
+  </div>
+  <p class="fine">예시로 만든 일반적인 카메라 모듈입니다. 특정 제품이 아니며 크기와 간격은 보기 좋게 조정했습니다.</p>
+</section>
+
+<section class="sec" id="chat">
+  <p class="idx">직접 해 보기 2</p>
+  <h2>문서에서 답을 찾는 상담 챗봇</h2>
+  <p class="sub">가상의 회사 '한빛센서'의 거리 센서 HB-200 자료 네 권을 넣어 둔 상담 창입니다. 아래 질문을 누르거나 직접 물어보세요.</p>
+  <div class="chat rv">
+    <div class="chat-box">
+      <div class="chat-head"><span class="dot"></span>한빛센서 제품 상담 <em>가상 회사 · 시연용</em></div>
+      <div class="chat-log" id="chatlog" aria-live="polite"></div>
+      <div class="chips" id="chips"></div>
+      <form class="chat-form" id="chatform">
+        <input id="chatinput" type="text" autocomplete="off" placeholder="예: 실외에서도 쓸 수 있나요?" aria-label="질문 입력">
+        <button type="submit">보내기</button>
+      </form>
+    </div>
+    <aside class="chat-side">
+      <h3>넣어 둔 자료</h3>
+      <ul id="doclist"></ul>
+      <h3>이 창이 하는 일</h3>
+      <ul>
+        <li>질문과 가장 가까운 문단을 찾아 답합니다.</li>
+        <li>답 아래에 근거 문단을 그대로 보여 줍니다.</li>
+        <li>자료에 없는 질문에는 지어내지 않고 없다고 답합니다.</li>
+      </ul>
+      <p class="fine">이 시연은 언어 모델 없이 브라우저 안에서 문서 검색만으로 동작하는 축소판입니다. 실제로 만들 때는 언어 모델을 연결해 질문을 더 폭넓게 이해하고 문장을 다듬으며, 근거 표시와 '자료에 없음' 처리는 같은 방식으로 둡니다.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <h2>진행 방식</h2>
+  <p class="sub">정지 화면으로 색과 구도를 먼저 확인받은 뒤 전체 제작에 들어갑니다.</p>
+  <ol class="steps">
+    <li class="rv"><span>1</span><strong>자료 받기</strong><p>도면이나 CAD, 제품 사진, 카탈로그, 자주 받는 질문 가운데 있는 것만 주시면 됩니다. CAD가 없으면 사진과 치수를 보고 형상을 새로 만듭니다.</p></li>
+    <li class="rv"><span>2</span><strong>구성안</strong><p>장면 순서와 화면에 들어갈 문구를 한 장으로 정리해 보냅니다. 여기서 빠진 내용과 틀린 내용을 잡습니다.</p></li>
+    <li class="rv"><span>3</span><strong>정지 화면 확인</strong><p>정지 화면 두세 장으로 색과 구도를 먼저 확정합니다. 전체를 만든 뒤에 색을 바꾸면 시간이 가장 많이 들기 때문입니다.</p></li>
+    <li class="rv"><span>4</span><strong>납품</strong><p>영상은 MP4, 웹은 소스 전체를 드립니다. 챗봇은 문서를 직접 바꿔 넣는 방법까지 안내합니다.</p></li>
+  </ol>
+</section>
+
+<section class="sec" id="about">
+  <p class="idx">만드는 사람</p>
+  <h2>구조를 한눈에</h2>
+  <div class="about rv">
+    <p>Jincastle Studio는 한 사람이 운영하는 1인 스튜디오입니다. 대학원에서 메타표면과 실리콘 포토닉스 소자를 설계하고 전자기 시뮬레이션으로 검증하는 연구를 했습니다. 그래서 광학, 반도체, 센서 제품은 사양서를 직접 읽고 구조를 이해한 다음에 화면을 짭니다.</p>
+    <p>영상과 3D 웹은 코드(Three.js)로 만듭니다. 장면이 코드로 남아 있어서 문구나 색, 부품 순서를 바꿔 다시 뽑기가 쉽고, 같은 장면을 영상과 웹 양쪽에 씁니다.</p>
+    <p class="tools">Three.js · GSAP · HyperFrames · FFmpeg · Python</p>
+    <a class="more" href="https://jin-castle.github.io/" target="_blank" rel="noopener">연구 소개 사이트</a>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <h2>문의</h2>
+  <p class="sub">제품이 무엇인지, 결과물을 어디에 쓸지, 언제 필요한지 알려 주세요. 자료를 보고 범위와 견적을 드립니다. 자료는 처음부터 다 갖추지 않아도 됩니다.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:bgs4652@gmail.com">bgs4652@gmail.com</a>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 Jincastle Studio</footer>
+
+<script src="js/site.js"></script>
+<script src="js/chat.js"></script>
+<script type="module" src="js/demo3d.js"></script>
+</body>
+</html>
